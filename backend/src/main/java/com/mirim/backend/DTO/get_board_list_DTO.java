@@ -4,8 +4,7 @@ import java.time.LocalDateTime;
 
 public record get_board_list_DTO(
         int boardId,
-        String title,
-        String nickname,
+        String userNickname,
         String categoryName,
         String title,
         String boardText,

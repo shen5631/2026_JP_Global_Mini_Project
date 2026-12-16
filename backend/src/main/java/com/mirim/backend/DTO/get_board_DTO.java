@@ -4,10 +4,8 @@ import java.time.LocalDateTime;
 
 public record get_board_DTO(
         int boardId,
-        Integer userId,
-        String nickname,
-        String gender,
-        int age,
+        Integer userAi,
+        String userNickname,
         String userCountry,
         boolean userLocal,
         int categoryId,
